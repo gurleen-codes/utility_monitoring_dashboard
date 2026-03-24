@@ -1,0 +1,16 @@
+meter_id,region,timestamp,kwh_usage,voltage,event_type,device_status
+M1001,North,2026-03-20 08:00:00,12.5,230,normal,active
+M1002,South,2026-03-20 08:15:00,9.8,228,normal,active
+M1003,East,2026-03-20 08:30:00,15.1,231,fault,inactive
+M1004,West,2026-03-20 08:45:00,11.2,229,normal,active
+M1005,North,2026-03-20 09:00:00,13.7,227,fault,active
+M1006,South,2026-03-20 09:15:00,8.9,232,normal,active
+M1007,East,2026-03-20 09:30:00,0.0,235,offline,inactive
+M1008,West,2026-03-20 09:45:00,14.4,226,normal,active
+M1009,North,2026-03-20 10:00:00,10.5,224,normal,active
+M1010,South,2026-03-20 10:15:00,16.2,233,fault,active
+M1005,North,2026-03-20 09:00:00,13.7,227,fault,active
+M1011,2026-03-20 09:00:00,13.7,227,fault,active
+M1012,North,2026-03-20 090:00:000,13.7,227,fault,active
+M1013,North,2026-03-20 09:00:00,-13.7,227,fault,active
+M1014,North,2026-03-20 09:00:00,13.7,10000,fault,active
