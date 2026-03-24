@@ -8,7 +8,7 @@ def check_valid_timestamps(df: pd.DataFrame):
 	parsed = pd.to_datetime(df["timestamp"], errors="coerce")
 	return parsed.notna().all()
 
-def check_duplicated_keys(df: pd.DataFrame):
+def check_no_duplicated_keys(df: pd.DataFrame):
 	return not df.duplicated(subset=["meter_id","timestamp"]).any()
 
 def check_impossible_kwh(df: pd.DataFrame):
